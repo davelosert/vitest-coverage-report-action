@@ -46,8 +46,8 @@
     "esbuild": "0.28.2",
     "semantic-release": "26.0.2",
     "semantic-release-github-actions-tags": "2.0.2",
-    "typescript": "7.0.2",
-    "vite": "8.4.2",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
     "vitest": "5.1.2"
   }
 }
